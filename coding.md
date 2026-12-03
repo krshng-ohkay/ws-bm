@@ -19,6 +19,7 @@
 ### [lang] C:
 // [clisp](https://clisp.sourceforge.io/)
 // [clojure](https://clojure.org/)
+// [common-lisp](https://common-lisp.net/)
 //
 
 ### [lang] D:
