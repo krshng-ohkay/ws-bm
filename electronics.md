@@ -20,6 +20,7 @@
 // [adafruit](https://www.adafruit.com/)
 // [analog-museum](https://www.analogmuseum.org/english/)
 // [arduboy](https://arduboy.com/)
+// [arduino-uno-assembly](https://gist.github.com/mhitza/8a4608f4dfdec20d3879)
 // [arduino-interfacing](https://lastminuteengineers.com/electronics/arduino-projects/)
 // [arduino-tutorials-paul-mcwhorter](https://www.youtube.com/playlist?list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)
 // [armachat](https://github.com/bobricius/armachat)
