@@ -15,6 +15,7 @@
 
 ### C:
 // [awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
+// [awesome-chip-8](https://chip-8.github.io/links/)
 // [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps)
 // [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding)
 //
