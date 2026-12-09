@@ -118,6 +118,7 @@
 ### N:
 // [neon-skylines](https://zaphyk.itch.io/neon-skylines)
 // [nine-till-void](https://benal.itch.io/ninetillvoid)
+// [nmos](https://ikeralir.itch.io/nmos)
 // [novena](https://haraiva.itch.io/novena)
 //
 
